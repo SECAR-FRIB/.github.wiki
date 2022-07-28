@@ -19,7 +19,7 @@
 
 #### 5. $ git config user.name "your name"
 > $ git config user.email "your email"\
-> On experimental accounts, git has been configured to require user's name and email for commits and pushes. These commands enter the user information in ~\.gitconfig.\
+> On experimental accounts, git has been configured to require user's name and email for commits and pushes. These commands enter the user information in ~/.gitconfig.\
 > You can check the user details entered by $ git config --list
 
 #### 6. $ git commit -m "write some message on what was changed"
@@ -32,4 +32,4 @@
 
 #### 8. $ git config --unset user.name
 > $ git config --unset user.email\
-> When finished, remove your name and email from ~\.gitconfig so that the next user doesn't push changes in your name.
+> When finished, remove your name and email from ~/.gitconfig so that the next user doesn't push changes in your name.
