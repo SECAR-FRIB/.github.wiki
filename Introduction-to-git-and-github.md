@@ -2,7 +2,7 @@
 
 ## Git
 * Git is a tool for version control of projects (called repositories in git lingo).
-* It is installed on one's local machine and can be used with command-line. See the [commands page]() for the most commonly used commands.
+* It is installed on one's local machine and can be used with command-line. See the [commands page](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow) for the most commonly used commands.
 * It allows to track the changes made to a code and to keep a record of different versions.
 
 ## Github
