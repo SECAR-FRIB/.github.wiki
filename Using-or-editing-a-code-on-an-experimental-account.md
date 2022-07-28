@@ -33,3 +33,10 @@
 #### 8. $ git config --unset user.name
 > $ git config --unset user.email\
 > When finished, remove your name and email from ~/.gitconfig so that the next user doesn't push changes in your name.
+
+\
+\
+\
+\
+Contact: Ruchi Garg (ruchi.garg.phys@gmail.com)
+
