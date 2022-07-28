@@ -1,1 +1,1 @@
-Introduction to git and github``
+[Introduction to git and github](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
