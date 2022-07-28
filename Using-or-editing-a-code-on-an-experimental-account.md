@@ -23,13 +23,13 @@
 > You can check the user details entered by $ git config --list
 
 #### 6. $ git commit -m "write some message on what was changed"
-> Commit the changes to the local repository.
-> This step won't go through if no user is defined in the ~/.gitconfig. In that case, see step 5.\ 
+> Commit the changes to the local repository.\
+> **Important**: this step won't go through if no user is defined in the ~/.gitconfig. In that case, see step 5.
 
-#### 7. $ git push origin \<branchname\>\
+#### 7. $ git push origin \<branchname\>
 > Push the changes to remote repository.\
 > You should receive a prompt to make a pull request. Follow the link in the prompt to create the pull request on github page.
 
 #### 8. $ git config --unset user.name
-> $ git config --unset user.email
+> $ git config --unset user.email\
 > When finished, remove your name and email from ~\.gitconfig so that the next user doesn't push changes in your name.
