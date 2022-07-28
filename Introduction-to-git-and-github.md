@@ -19,6 +19,6 @@ I followed [this tutorial video](https://www.youtube.com/watch?v=RGOj5yH7evk&t=1
 \
 \
 \
-Written by - Ruchi Garg (ruchi.garg.phys@gmail.com)
+Contact: Ruchi Garg (ruchi.garg.phys@gmail.com)
 
 
