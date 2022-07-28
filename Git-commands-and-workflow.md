@@ -60,7 +60,7 @@
 #### Pull request
 > It is a request to have your branch pulled into another branch. For example, a pull request to merge the feature branch into the base branch.
 #### Forking
-> Forking a repository creates an independent copy of the repository on forkee's github account. It is different from cloning because it creates a copy that has no ties with the original repository.\
+> Forking a repository creates an independent copy of the repository on forkee's github account. It is different from cloning because it creates a copy that has no ties with the original repository.
 
 \
 \
