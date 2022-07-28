@@ -58,6 +58,6 @@
 #### Branching
 > When making some changes to a code, it is a good practice to create a new branch with some descriptive name after pulling the base branch from remote repo. Once the changes are committed and pushed (to this new branch), a pull request should be created by visiting github. Once the Pull Request is viewed and approved, the changes (in the new branch) can be merged with the base branch. 
 #### Pull request
-It is a request to have your branch pulled into another branch. For example, a pull request to merge the feature branch into the base branch.
+> It is a request to have your branch pulled into another branch. For example, a pull request to merge the feature branch into the base branch.
 #### Forking
 > Forking a repository creates an independent copy of the repository on forkee's github account. It is different from cloning because it creates a copy that has no ties with the original repository. 
