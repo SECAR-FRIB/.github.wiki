@@ -6,4 +6,4 @@ If you are totally new to git, the following links might be useful in getting st
 * [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
 Recommended for all the members:
-* [Using or editing a code on one of the experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Using-or-editing-a-code-on-an-experimental-account).
+* [Working with repositories on one of the experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account).
