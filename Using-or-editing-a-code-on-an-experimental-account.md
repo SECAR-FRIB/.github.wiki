@@ -1,6 +1,9 @@
-## Steps to follow
+**Important**:
+* You will need write permission to push any changes to the repository. As a member of the organisation, your base permission is _**read only**_ for the repositories that are not created by you. So the repository owner would need to give you the write permission.
+* If you are [creating a new repository]() on an experimental account (either cloning a repo from github or adding a remote to a local repo), it is recommended to use https method. This is to ensure that every pull/push would require user's the github credentials and only users with write access will be able to push.
 
-**Important**: You will need write permission to push any changes to the repository. As a member of the organisation, your base permission is read only for the repositories that are not created by you. So the repository owner would need to give you the write permission.
+
+## Steps to follow
 
 #### 1. $ git pull
 
