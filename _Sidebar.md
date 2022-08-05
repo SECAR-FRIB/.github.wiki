@@ -4,4 +4,4 @@
 
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
-[Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Using-or-editing-a-code-on-an-experimental-account)
+[Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
