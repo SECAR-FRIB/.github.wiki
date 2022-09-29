@@ -8,7 +8,7 @@
 ## Github
 Github (or gitlab, bitbucket, etc..) are websites where the git repositories can be hosted for purposes such as sharing a project with the collaborators or working on a project on more than 1 machine.
 
-### Resources to learn about git
+## Resources to learn about git
 There are numerous tutorials on the internet to learn about the git and github.
 
 I followed [this tutorial video](https://www.youtube.com/watch?v=RGOj5yH7evk&t=1061s) to get started.
