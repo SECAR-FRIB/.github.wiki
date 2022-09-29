@@ -14,6 +14,12 @@
 * [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
+<details open>
+<summary>Want to ruin the surprise?</summary>
+<br>
+Well, you asked for it!
+</details>
+
 ### Code on shared accounts:
 
 * [Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
