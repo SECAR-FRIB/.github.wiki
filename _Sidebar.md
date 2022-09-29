@@ -13,10 +13,11 @@
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
 * [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
-* <details><summary>Commonly used commands</summary>
+* [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)
   * [Initialise a git repo on local machine](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#initialise-a-git-repository-on-local-machine)
   * [Updating local workspace with the latest remote version](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-local-workspace-with-the-latest-remote-version)
-  * [Updating remote repo with local changes](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-remote-repo-with-local-changes)</details>
+  * [Updating remote repo with local changes](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-remote-repo-with-local-changes)
+  * [Branching and merging](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#branching-and-merging)
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
 
