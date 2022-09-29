@@ -6,7 +6,8 @@
 
 [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
 * [What is Git?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#git)
-* [What is GitHub?]()
+* [What is GitHub?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#github)
+* [Resources to learn more](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#resources-to-learn-about-git)
 
 * [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
