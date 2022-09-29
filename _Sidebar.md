@@ -10,9 +10,11 @@
 * [Resources to learn more](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#resources-to-learn-about-git)
 
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
-* [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
-* <details><summary>Commonly used commands</summary>
-This is how you dropdown.
+[Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
+<details><summary>Commonly used commands</summary>
+<details><summary>This is how you dropdown</summary>
+this is how you do dropdown inception
+</details>
 </details>
 
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
