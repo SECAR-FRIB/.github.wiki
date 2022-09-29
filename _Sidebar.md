@@ -1,7 +1,13 @@
-[Homepage](https://github.com/SECAR-FRIB/.github/wiki)
+# SECAR GitHub wiki
 
-[Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
+* [Home](https://github.com/SECAR-FRIB/.github/wiki)
 
-[Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
+# Pages with base git/github info
 
-[Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
+* [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
+
+* [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
+
+# Recommended reading for all members:
+
+* [Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
