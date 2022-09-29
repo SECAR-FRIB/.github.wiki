@@ -11,8 +11,8 @@
 
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 * [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
-* [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)<details>
-<summary></summary>
+* <details>
+<summary> [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands) </summary>
 <br>
 This is how you dropdown.
 </details>
