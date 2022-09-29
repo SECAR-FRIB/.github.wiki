@@ -12,8 +12,8 @@
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
 <details><summary>Commonly used commands</summary>
-<details><summary>This is how you dropdown</summary>
-this is how you do dropdown inception
++ <details><summary>This is how you dropdown</summary>
++ this is how you do dropdown inception
 </details>
 </details>
 
