@@ -12,7 +12,7 @@
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 * [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
 * <details>
-<summary> Commonly used commands </summary>
+<summary>Commonly used commands</summary>
 <br>
 This is how you dropdown.
 </details>
