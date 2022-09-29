@@ -1,8 +1,8 @@
-###SECAR GitHub wiki
+### SECAR GitHub wiki
 
 [Home](https://github.com/SECAR-FRIB/.github/wiki)
 
-###Basic git/github info
+### Basic git/github info
 
 [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
 
@@ -23,6 +23,6 @@
   * [Pull request](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#pull-request)
   * [Forking](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#forking)
 
-###Code on shared accounts
+### Code on shared accounts
 
 [Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
