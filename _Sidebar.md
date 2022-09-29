@@ -2,7 +2,7 @@
 
 * [Home](https://github.com/SECAR-FRIB/.github/wiki)
 
-# Pages with base git/github info
+# Basic git/github info
 
 * [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
 
