@@ -14,13 +14,12 @@
 
 * [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
 * <details>
-  <summary></summary>
+  <summary>Commonly used commands</summary>
 
   * [Initialise a git repo on local machine](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#initialise-a-git-repository-on-local-machine)
   * [Updating local workspace with the latest remote version](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-local-workspace-with-the-latest-remote-version)
 
-  </details>&nbsp;<a href="/about/about_team.htm">team</a>
-* [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)
+  </details>
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
 
