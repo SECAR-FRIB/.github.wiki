@@ -16,6 +16,7 @@
 <br>
 This is how you dropdown.
 </details>
+
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
 
