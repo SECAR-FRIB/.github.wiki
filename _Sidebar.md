@@ -17,7 +17,7 @@
   <summary>Commonly used commands</summary>
   * [Initialise a git repo on local machine](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#initialise-a-git-repository-on-local-machine)
   * [Updating local workspace with the latest remote version](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-local-workspace-with-the-latest-remote-version)
-  * [Updating remote repo with local changes](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-remote-repo-with-local-changes) </details>
+  * [Updating remote repo with local changes](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-remote-repo-with-local-changes) </details> <\br>
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
 
