@@ -5,14 +5,17 @@
 ### Basic git/github info
 
 [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
+
 * [What is Git?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#git)
-  * [What is GitHub?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#github)
-  * [Resources to learn more](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#resources-to-learn-about-git)
+* [What is GitHub?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#github)
+* [Resources to learn more](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#resources-to-learn-about-git)
 
 [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
-[Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
-<details><summary>Commonly used commands</summary>
-</details>
+
+* [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
++ <details>
+  <summary>Commonly used commands</summary>
+  </details>
 
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
