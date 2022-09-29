@@ -5,9 +5,10 @@
 ## Basic git/github info
 
 * [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
+> [Git]()
 
 * [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
-## Recommended reading for all members:
+## Code on shared accounts:
 
 * [Repos on experimental accounts](https://github.com/SECAR-FRIB/.github/wiki/Working-with-repositories-on-an-experimental-account)
