@@ -9,7 +9,10 @@
 * [What is GitHub?](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#github)
 * [Resources to learn more](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#resources-to-learn-about-git)
 
-* [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
+[Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
+* [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
+* [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)
+* [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
 ### Code on shared accounts:
 
