@@ -5,7 +5,7 @@
 ## Basic git/github info
 
 * [Introduction to git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github)
-> [Git]()
+> [Git](https://github.com/SECAR-FRIB/.github/wiki/Introduction-to-git-and-github#git)
 
 * [Git commands and workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow)
 
