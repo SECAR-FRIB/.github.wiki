@@ -14,7 +14,7 @@
 
 * [Git workflow](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#git-workflow-diagram)
 + <details>
-  <summary>Commonly used commands</summary>
+  <summary>[Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)</summary>
   </details>
 
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
