@@ -19,7 +19,7 @@
   * [Initialise a git repo on local machine](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#initialise-a-git-repository-on-local-machine)
   * [Updating local workspace with the latest remote version](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#updating-local-workspace-with-the-latest-remote-version)
 
-  </details> <a href="/about/about_team.htm">team</a>
+  </details><a href="/about/about_team.htm">team</a>
 * [Commonly used commands](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#commonly-used-commands)
 * [Terminology](https://github.com/SECAR-FRIB/.github/wiki/Git-commands-and-workflow#terminology)
 
