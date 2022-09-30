@@ -6,23 +6,23 @@
 * ### Initialise a git repository on local machine
 
   * #### git init
-  Creates a new local repository. In other words, it **init**ialises _git repository_ in the local _workspace_ where it is executed from (usually in a project's main directory). It creates a hidden .git folder that you can see using ls -a command.
+    Creates a new local repository. In other words, it **init**ialises _git repository_ in the local _workspace_ where it is executed from (usually in a project's main directory). It creates a hidden .git folder that you can see using ls -a command.
 
   * #### git clone
-  Brings a repository from web host (github) to your local machine.
+    Brings a repository from web host (github) to your local machine.
 
 
-### Updating local workspace with the latest remote version
+* ### Updating local workspace with the latest remote version
 
-> #### git pull
-> > Downloads the latest version of the base branch on the _remote repository_.
+  * #### git pull
+    Downloads the latest version of the base branch on the _remote repository_.
 
-### Updating remote repo with local changes
+* ### Updating remote repo with local changes
 
-> #### git add
-> > Tells git to add the files to the _stagearea_ (intermediate area between _workspace_ and _git repository_). It has to be executed with some option. Examples:
-> > * git add -A = Stages all the new/modified files. Be careful with it in case there are files in the _workspace_ that you would rather not add to the local or remote _git repository_.
-> > * git add * = Same as git add -A.
+  * #### git add
+    Tells git to add the files to the _stagearea_ (intermediate area between _workspace_ and _git repository_). It has to be executed with some option. Examples:
+    \* git add -A = Stages all the new/modified files. Be careful with it in case there are files in the _workspace_ that you would rather not add to the local or remote _git repository_.
+    \* git add * = Same as git add -A.
 > > * git add \<filename\> = Stages only the \<filename\>.
 > > * A full list of add options can be found [here](https://git-scm.com/docs/git-add).
 > 
