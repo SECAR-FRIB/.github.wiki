@@ -1,6 +1,7 @@
 ## Git workflow diagram
 ![image](https://user-images.githubusercontent.com/20517222/181628909-7283b52c-cb56-4f77-b92a-8487965f3905.png)
 
+
 ## Commonly used commands
 
 * ### Initialise a git repository on local machine
