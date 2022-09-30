@@ -1,5 +1,5 @@
 ## Git workflow diagram
-![image](https://user-images.githubusercontent.com/20517222/181628909-7283b52c-cb56-4f77-b92a-8487965f3905.png)
+![image](https://user-images.githubusercontent.com/20517222/193337457-55782665-e4f6-4a01-8142-788b4e92e354.png)
 
 
 ## Commonly used commands
