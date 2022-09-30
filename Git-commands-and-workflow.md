@@ -3,14 +3,14 @@
 
 ## Commonly used commands
 
-### Initialise a git repository on local machine
+* ### Initialise a git repository on local machine
 
-> #### git init
-> > Creates a new local repository. In other words, it **init**ialises _git repository_ in the local _workspace_ where it is executed from (usually in a project's main directory). It creates a hidden .git folder that you can see using ls -a command.
->
-> #### git clone
-> > Brings a repository from web host (github) to your local machine.
-> 
+  * #### git init
+     Creates a new local repository. In other words, it **init**ialises _git repository_ in the local _workspace_ where it is executed from (usually in a project's main directory). It creates a hidden .git folder that you can see using ls -a command.
+
+  * #### git clone
+     Brings a repository from web host (github) to your local machine.
+
 
 ### Updating local workspace with the latest remote version
 
