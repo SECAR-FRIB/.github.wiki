@@ -1,4 +1,10 @@
-## Git workflow diagram
+## Git workflow
+The basic general workflow with an existing git repository is as following:
+1. pull = update the local workspace with the latest version of the remote repository.
+2. Make edits.
+3. add and commit = save the changes to the local git repository.
+4. push = push the local repository version to the remote.
+
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/20517222/193338887-44d52c87-df14-48f7-a206-9152a58957d3.png">
 
 
