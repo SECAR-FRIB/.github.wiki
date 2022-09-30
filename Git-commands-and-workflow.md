@@ -9,9 +9,9 @@ The basic general workflow with an existing git repository is as following:
 
 ## Creating a new repository
 
-### Case I: Starting a new project
-### Case II: The project already exists on local machine
-### Case III: Make a copy of an existing GitHub repository 
+#### Case I: Starting a new project
+#### Case II: The project already exists on local machine
+#### Case III: Make a copy of an existing GitHub repository 
 
 
 ## Commonly used commands
