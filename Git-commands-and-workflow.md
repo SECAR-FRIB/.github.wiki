@@ -1,5 +1,5 @@
 ## Git workflow diagram
-<img width="700" alt="image" src="https://user-images.githubusercontent.com/20517222/193337793-02b68abc-781a-499c-91e9-de4b0cd580d5.png">
+<img width="750" alt="image" src="https://user-images.githubusercontent.com/20517222/193338887-44d52c87-df14-48f7-a206-9152a58957d3.png">
 
 
 
