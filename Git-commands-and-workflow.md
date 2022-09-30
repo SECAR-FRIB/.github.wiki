@@ -51,7 +51,7 @@
   * #### git diff
     Check the differences between the current and the base branch.
  
-  * #### *git merge \<basebranchname\>*
+  * #### git merge \<basebranchname\>
     Locally merge with the latest pulled base branch so that you are not developing an older version.
 
 ## Terminology
