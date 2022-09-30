@@ -7,6 +7,11 @@ The basic general workflow with an existing git repository is as following:
 
 <img width="750" alt="image" src="https://user-images.githubusercontent.com/20517222/193338887-44d52c87-df14-48f7-a206-9152a58957d3.png">
 
+## Creating a new repository
+
+### Case I: Starting a new project
+### Case II: The project already exists on local machine
+### Case III: Make a copy of an existing GitHub repository 
 
 
 ## Commonly used commands
